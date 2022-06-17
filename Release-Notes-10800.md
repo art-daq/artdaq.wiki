@@ -49,5 +49,5 @@ To see the trace messages after running *artdaq*:
 -   <code>‘tshow -n artdaq’</code>
 
 More complete TRACE documentation is available
-[here](https://cdcvs.fnal.gov/redmine/projects/trace/repository/show/doc)
+[here](https://github.com/art-daq/trace/repository/show/doc)
 (for example, see the users guide).

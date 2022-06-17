@@ -79,9 +79,9 @@ of such a class include the following:
 There is a page in the *artdaq_demo* documentation that provide more
 information about how FragmentGenerators work. This are the following:
 
--   https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/wiki/How_to_write_a\_fragment_generator
+-   https://github.com/art-daq/artdaq-demo/wiki/How_to_write_a\_fragment_generator
 
 In addition, the interface defined by the CommandableFragmentGenerator
 is shown in its header file:
 
--   https://cdcvs.fnal.gov/redmine/projects/artdaq/repository/revisions/develop/entry/artdaq/Application/CommandableFragmentGenerator.hh
+-   https://github.com/art-daq/artdaq/repository/revisions/develop/entry/artdaq/Application/CommandableFragmentGenerator.hh

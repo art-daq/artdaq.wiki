@@ -180,7 +180,7 @@ sometimes helpful.
 Option 1: set the *debug_cout* parameter to “true” in the FHiCL file
 that you use to run *artdaqDriver*. (This parameter should exist at the
 top level in your FHiCL document.
-[Here](https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/develop/entry/tools/fcl/DemoDriverNoDisk.fcl)
+[Here](https://github.com/art-daq/artdaq-demo/repository/revisions/develop/entry/tools/fcl/DemoDriverNoDisk.fcl)
 is an example.)
 
 Option 2: create a temporary MessageFacility FHiCL file with severity
@@ -221,7 +221,7 @@ following steps:
     <fhicl_config_file>
 -   more information on controlling TRACE output is available in the
     [TRACE User’s
-    Guide](https://cdcvs.fnal.gov/redmine/projects/trace/wiki/TRACE_Users_Guide#CONVENIENCE-FUNCTIONS)  
+    Guide](https://github.com/art-daq/trace/wiki/TRACE_Users_Guide#CONVENIENCE-FUNCTIONS)  
     }}
 
 ### Enabling Debug Messages from BoardReader processes (and other artdaq processes)

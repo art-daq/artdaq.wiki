@@ -26,9 +26,9 @@ The default set of qualifiers for this version of *artdaq* is
 ## External Package Changes
 
 -   [artdaq_core
-    v1_05_06](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10506)
+    v1_05_06](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10506)
 -   [artdaq_utilities
-    v1_00_08](https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq_utilities_Release_Notes_10008)
+    v1_00_08](https://github.com/art-daq/artdaq_utilities/wiki/Artdaq_utilities_Release_Notes_10008)
 
 ## *artdaq* version:“v1_13_01”
 

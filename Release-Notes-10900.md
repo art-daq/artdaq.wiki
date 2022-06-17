@@ -10,7 +10,7 @@ This version of *artdaq* is the first one to depend on *artdaq_core*
 ## External Package Changes
 
 -   a dependence on [artdaq_core
-    v1_00_01](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10001)
+    v1_00_01](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10001)
     was added
 
 ## *artdaq* version:“v1_09_00”

@@ -65,7 +65,7 @@ The default set of qualifiers for this version of *artdaq* is
 ## Dependent Package Notes
 
 -   [artdaq_core
-    v1_04_09](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10409)
+    v1_04_09](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10409)
 -   [art
     v1_12_05](https://cdcvs.fnal.gov/redmine/projects/art/wiki/Release_Notes_11205)
 -   [art

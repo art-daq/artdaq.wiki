@@ -4,7 +4,7 @@
 
 This release is the first to have DAQ monitoring metrics (e.g. using
 Ganglia). Please see the [online monitoring
-notes](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Online_Monitoring)
+notes](https://github.com/art-daq/artdaq/wiki/Online_Monitoring)
 for information on how to enable metrics reporting.
 
 This version of *artdaq* can be built against *art* v1_12_05, v1_12_04,
@@ -43,7 +43,7 @@ The default set of qualifiers for this version of *artdaq* is
 ## External Package Changes
 
 -   [artdaq_core
-    v1_04_09](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10409)
+    v1_04_09](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10409)
     -   [art
         v1_12_05](https://cdcvs.fnal.gov/redmine/projects/art/wiki/Release_Notes_11205)
 
@@ -64,14 +64,14 @@ The default set of qualifiers for this version of *artdaq* is
         rather thoroughly on the DarkSide-50 teststand at Fermilab using
         the Ganglia plugin.
     -   See
-        https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Online_Monitoring
+        https://github.com/art-daq/artdaq/wiki/Online_Monitoring
 -   Issue \#7647: Provide over-ridable method calls before mutex locking
     in CommandableFragmentGenerator StopCmd and PauseCmd methods
 
 ### Bug fixes:
 
 -   See the [artdaq_core
-    v1_04_09](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10409)
+    v1_04_09](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10409)
     release notes.
 
 ### Operational changes:
@@ -85,7 +85,7 @@ The default set of qualifiers for this version of *artdaq* is
 ## Dependent Package Notes
 
 -   [artdaq_core
-    v1_04_09](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10409)
+    v1_04_09](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10409)
 -   [art
     v1_12_05](https://cdcvs.fnal.gov/redmine/projects/art/wiki/Release_Notes_11205)
 -   [art

@@ -11,7 +11,7 @@ This version of *artdaq* depends on *art* v1_10_00b (through
 ## External Package Changes
 
 -   [artdaq_core
-    v1_02_01](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10201)
+    v1_02_01](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10201)
     -   [art
         v1_10_00b](https://cdcvs.fnal.gov/redmine/projects/art/wiki/Release_Notes_11000b)
 

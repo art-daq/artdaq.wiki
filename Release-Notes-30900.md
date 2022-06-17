@@ -19,7 +19,7 @@ configuration domain; pre-v3_09_00 configurations will not work with
 v3_09_00 without modification, and vice-versa. To migrate from v3_08_00
 to v3_09_00, one must change your FragmentNamingService to a
 FragmentNameHelper plugin. See
-https://cdcvs.fnal.gov/redmine/projects/artdaq-core-demo/repository/revisions/develop/entry/artdaq-core-demo/Overlays/ArtdaqDemo_fragmentNameHelper.cc
+https://github.com/art-daq/artdaq-core-demo/repository/revisions/develop/entry/artdaq-core-demo/Overlays/ArtdaqDemo_fragmentNameHelper.cc
 for details on this class.
 
 ## Reference

@@ -32,7 +32,7 @@ The default set of qualifiers for this version of *artdaq* is
 ## External Package Changes
 
 -   [artdaq_core
-    v1_04_05](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10405)
+    v1_04_05](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10405)
     -   [art
         v1_12_01](https://cdcvs.fnal.gov/redmine/projects/art/wiki/Release_Notes_11201)
 
@@ -90,12 +90,12 @@ v1_04_05 release notes (link above) since those naturally affect
     release and starting to use *cetbuildtools* v4_01_xx for the first
     time should take a look at the changes that are needed for the newer
     *cetbuildtools* that are listed
-    [here](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10303).
+    [here](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10303).
 
 ## Dependent Package Notes
 
 -   [artdaq_core
-    v1_04_05](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10405)
+    v1_04_05](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10405)
 -   [art
     v1_12_01](https://cdcvs.fnal.gov/redmine/projects/art/wiki/Release_Notes_11201)
 -   [art

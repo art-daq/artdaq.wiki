@@ -16,7 +16,7 @@ This wiki is primarily useful for developers of the artdaq package
 itself (as opposed to developers who are assembling a DAQ using artdaq
 components). To learn how to combine artdaq components into a
 functioning DAQ system, take a look at the [artdaq-demo
-wiki](https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/wiki)
+wiki](https://github.com/art-daq/artdaq-demo/wiki)
 
 # For Users
 
@@ -53,7 +53,7 @@ wiki](https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/wiki)
 -   [[driver.cc configuration parameters]]
 -   Or [[detailed overview]]
 
-## [artdaq-demo wiki](https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/wiki) - [[artdaq-demo:The artdaq-demo Examples]]
+## [artdaq-demo wiki](https://github.com/art-daq/artdaq-demo/wiki) - [[artdaq-demo:The artdaq-demo Examples]]
 
 ## [[Artdaq (experiment) installations]]
 
