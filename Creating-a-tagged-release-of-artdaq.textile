@@ -7,7 +7,7 @@ h2. Release Checklist
 Use this matrix to help keep track of the status of each product through the release cycle. Products are *listed in build-dependency order* (i.e. by following this order, you should have all artdaq dependencies built by the time you get to each package)
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+| previous | new |
 | 1.| TRACE                 | | | | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | | | | |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | | | | |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -24,7 +24,7 @@ Use this matrix to help keep track of the status of each product through the rel
 
 Key product deps:
 |/2.No.|/2. Product            |\2=. Version |
-                             |current | next|
+|current | next|
 |1.| art         | | |
 |2.|cetbuildtools| | |
 
@@ -81,7 +81,7 @@ h1. Tagged Releases
 h2. _artdaq_ v3_11_02 (All packages additionally tagged with "artdaq-v3_11_02")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_17_03    | v3_17_04 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_08_01    | v3_08_04 |=. X |=. [[Release_Notes|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_07_01    | v1_07_02 |=. X |=. [[artdaq-utilities:|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -99,7 +99,7 @@ h2. _artdaq_ v3_11_02 (All packages additionally tagged with "artdaq-v3_11_02")
 h2. _artdaq_ v3_11_01 (All packages additionally tagged with "artdaq-v3_11_01") 
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_17_03 | v3_17_03 |=. X |=. [[trace:Release_Notes_31703|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_08_00 | v3_08_01 |=. X |=. [[Release_Notes|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_07_00 | v1_07_01 |=. X |=. [[artdaq-utilities:|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -117,7 +117,7 @@ h2. _artdaq_ v3_11_01 (All packages additionally tagged with "artdaq-v3_11_01")
 h2. _artdaq_ v3_11_00 (All packages additioanlly tagged with "artdaq-v3_11_00") 
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_17_01 | v3_17_03 |=. X |=. [[trace:Release_Notes_31703|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_07_05 | v3_08_00 |=. X |=. [[Artdaq_core_Release_Notes_30800|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_06_03 | v1_07_00 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10700|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -135,7 +135,7 @@ h2. _artdaq_ v3_11_00 (All packages additioanlly tagged with "artdaq-v3_11_00")
 h2. _artdaq_ v3_10_03 (All packages additioanlly tagged with "artdaq-v3_10_03") 
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_17_01 | v3_17_01 |=. X |=. [[trace:Release_Notes_31701|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_07_03 | v3_07_05 |=. X |=. [[Artdaq_core_Release_Notes_30705|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_06_02 | v1_06_03 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10603|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -155,7 +155,7 @@ h2. _artdaq_ v3_10_03 (All packages additioanlly tagged with "artdaq-v3_10_03")
 h2. _artdaq_ v3_10_02 (All packages additioanlly tagged with "artdaq-v3_10_02") 
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_17_01 | v3_17_01 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_07_01 | v3_07_03 |=. X | |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_06_01 | v1_06_02 |=. X | |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -175,7 +175,7 @@ h2. _artdaq_ v3_10_02 (All packages additioanlly tagged with "artdaq-v3_10_02")
 h2. _artdaq_ v3_10_01 (All packages additioanlly tagged with "artdaq-v3_10_01") 
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_17_01 | v3_17_01 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_07_00 | v3_07_01 |=. X | |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_06_00 | v1_06_01 |=. X | |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -195,7 +195,7 @@ h2. _artdaq_ v3_10_01 (All packages additioanlly tagged with "artdaq-v3_10_01")
 h2. _artdaq_ v3_10_00 (All packages additioanlly tagged with "artdaq-v3_10_00") 
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_17_01 | v3_17_01 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_06_12 | v3_07_00 |=. X | |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_11 | v1_06_00 |=. X | |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -215,7 +215,7 @@ h2. _artdaq_ v3_10_00 (All packages additioanlly tagged with "artdaq-v3_10_00")
 h2. _artdaq_ v3_09_06 (All packages additionally tagged with "artdaq-v3_09_06")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_17_01 | v3_17_01 |=. X |=. [[trace:Release_Notes_31701|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_06_10 | v3_06_12 |=. X |=. [[Artdaq_core_Release_Notes_30612|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_11 | v1_05_11 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10511|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -235,7 +235,7 @@ h2. _artdaq_ v3_09_06 (All packages additionally tagged with "artdaq-v3_09_06")
 h2. _artdaq_ v3_09_05 (All packages additionally tagged with "artdaq-v3_09_05")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_16_02 | v3_17_01 |=. X |=. [[trace:Release_Notes_31701|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_06_08 | v3_06_10 |=. X |=. [[Artdaq_core_Release_Notes_30610|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_10 | v1_05_11 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10511|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -255,7 +255,7 @@ h2. _artdaq_ v3_09_05 (All packages additionally tagged with "artdaq-v3_09_05")
 h2. _artdaq_ v3_09_04 (All packages additionally tagged with "artdaq-v3_09_04")
 
 |/2.No.|/2. Product         |\2=. Version         |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            | previous |    new   |
+| previous |    new   |
 | 1.| TRACE                 | v3_16_02 | v3_16_02 |=. X |=. [[trace:Release_Notes_31602|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_06_05 | v3_06_08 |=. X |=. [[Artdaq_core_Release_Notes_30608|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_09 | v1_05_10 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10510|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -278,7 +278,7 @@ Integration test results are [[Artdaq_Release_testing_documentation_and_results#
 h2. _artdaq_ v3_09_03 (All packages additionally tagged with "artdaq-v3_09_03")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_16_00 | v3_16_02 |=. X |=. [[trace:Release_Notes_31602|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_06_03 | v3_06_05 |=. X |=. [[Artdaq_core_Release_Notes_30605|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_08 | v1_05_09 |=. X |=. [[artdaq-utilities:|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -301,7 +301,7 @@ Integration test results are [[Artdaq_Release_testing_documentation_and_results#
 h2. _artdaq_ v3_09_02 (All packages additionally tagged with "artdaq-v3_09_02")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous   | new|
+|previous   | new|
 | 1.| TRACE                 | v3_15_09  | v3_16_00 |=. X |=. [[trace:Release_Notes_31600|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_06_01  | v3_06_03 |=. X |=. [[Artdaq_core_Release_Notes_30603|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_07  | v1_05_08 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10508|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -321,7 +321,7 @@ h2. _artdaq_ v3_09_02 (All packages additionally tagged with "artdaq-v3_09_02")
 h2. _artdaq_ v3_09_01 (All packages additionally tagged with "artdaq-v3_09_01")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_15_09 | v3_15_09  |=. X |=. [[trace:Release_Notes_31509|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_06_00 | v3_06_01  |=. X |=. [[Artdaq_core_Release_Notes_30601|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_06 | v1_05_07  |=. X |=. [[artdaq-utilities:|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -341,7 +341,7 @@ h2. _artdaq_ v3_09_01 (All packages additionally tagged with "artdaq-v3_09_01")
 h2. _artdaq_ v3_09_00 (All packages additionally tagged with "artdaq-v3_09_00")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_15_07 | v3_15_09 |=. X |=. [[trace:Release_Notes_31509|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_05_14 | v3_06_00 |=. X |=. [[Artdaq_core_Release_Notes_30600|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_05 | v1_05_06 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10506|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -361,7 +361,7 @@ h2. _artdaq_ v3_09_00 (All packages additionally tagged with "artdaq-v3_09_00")
 h2. _artdaq_ v3_08_00 (All packages additionally tagged with "artdaq-v3_08_00")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_15_05 | v3_15_07 |=. X |=. [[trace:Release_Notes_31507|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_05_10 | v3_05_14 |=. X |=. [[Artdaq_core_Release_Notes_30514|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_04 | v1_05_05 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10505|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -381,7 +381,7 @@ h2. _artdaq_ v3_08_00 (All packages additionally tagged with "artdaq-v3_08_00")
 h2. _artdaq_ v3_07_02 (All packages additionally tagged with "artdaq-v3_07_02")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_15_05 | v3_15_05 |=. X |=. [[trace:Release_Notes_31505|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_05_09 | v3_05_10 |=. X |=. [[Artdaq_core_Release_Notes_30510|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_03 | v1_05_04 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10504|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -400,7 +400,7 @@ h2. _artdaq_ v3_07_02 (All packages additionally tagged with "artdaq-v3_07_02")
 h2. _artdaq_ v3_07_01 (All packages additionally tagged with "artdaq-v3_07_01")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_15_03 | v3_15_05 |=. X |=. [[trace:Release_Notes_31505|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_05_07 | v3_05_09 |=. X |=. [[Artdaq_core_Release_Notes_30509|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_02 | v1_05_03 |=. X |=. [[artdaq-utilities:|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -419,7 +419,7 @@ h2. _artdaq_ v3_07_01 (All packages additionally tagged with "artdaq-v3_07_01")
 h2. _artdaq_ v3_07_00 (All packages additionally tagged with "artdaq-v3_07_00")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_15_03 | v3_15_05 |=. X |=. [[trace:Release_Notes_31505|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_05_07 | v3_05_09 |=. X |=. [[Artdaq_core_Release_Notes_30509|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_02 | v1_05_03 |=. X |=. [[artdaq-utilities:|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -438,7 +438,7 @@ h2. _artdaq_ v3_07_00 (All packages additionally tagged with "artdaq-v3_07_00")
 h2. _artdaq_ v3_06_02 (All packages additionally tagged with "artdaq-v3_06_02"
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_15_02  | v3_15_03 |=. X |=. [[TRACE:Release_Notes_31503|X]]       | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_05_03  | v3_05_07 |=. X |=. [[Artdaq_core_Release_Notes_30507|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_01  | v1_05_02 |=. X |=. [[artdaq-utilities:|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -457,7 +457,7 @@ h2. _artdaq_ v3_06_02 (All packages additionally tagged with "artdaq-v3_06_02"
 h2. _artdaq_ v3_06_01 (All packages additionally tagged with "artdaq-v3_06_01"
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_14_02  | v3_15_02 |=. X |=. [[TRACE:Release_Notes_31502|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_05_00  | v3_05_03 |=. X |=. [[Artdaq_core_Release_Notes_30503|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_05_00  | v1_05_01 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10501|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -476,7 +476,7 @@ h2. _artdaq_ v3_06_01 (All packages additionally tagged with "artdaq-v3_06_01"
 h2. _artdaq_ v3_06_00 (All packages additionally tagged with "artdaq-v3_06_00"
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_13_13 | v3_14_02 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_04_16 | v3_05_00 |=. X |=. [[Artdaq_core_Release_Notes_30500|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_11 | v1_05_00 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10500|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -495,7 +495,7 @@ h2. _artdaq_ v3_06_00 (All packages additionally tagged with "artdaq-v3_06_00"
 h2. _artdaq_ v3_05_00 (All packages additionally tagged with "artdaq-v3_05_00"
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            | previous  | new|
+| previous  | new|
 | 1.| TRACE                 | v3_13_12  | v3_13_13 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_04_11  | v3_04_16 |=. X |=. [[Artdaq_core_Release_Notes_30416|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_10  | v1_04_11 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10411|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -514,7 +514,7 @@ h2. _artdaq_ v3_05_00 (All packages additionally tagged with "artdaq-v3_05_00"
 h2. _artdaq_ v3_04_01 (All packages additionally tagged with "artdaq-v3_04_01")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_13_12 | v3_13_12 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_04_11 | v3_04_11 |=. X |=. [[Artdaq_core_Release_Notes_30411|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_10 | v1_04_10 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10410|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -532,7 +532,7 @@ h2. _artdaq_ v3_04_01 (All packages additionally tagged with "artdaq-v3_04_01")
 h2. _artdaq_ v3_04_00 (All packages additionally tagged with "artdaq-v3_04_00")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_13_11  | v3_13_12 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_04_09  | v3_04_11 |=. X |=. [[Artdaq_core_Release_Notes_30411|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_09  | v1_04_10 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10410|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -550,7 +550,7 @@ h2. _artdaq_ v3_04_00 (All packages additionally tagged with "artdaq-v3_04_00")
 h2. _artdaq_ v3_03_02 (All packages additionally tagged with "artdaq-v3_03_02")
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                             |previous| new|
+|previous| new|
 | 1.| TRACE              | v3_13_07 | v3_13_11 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core        | v3_04_03 | v3_04_09 |=. X |=. [[Artdaq_core_Release_Notes_30409|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_08 | v1_04_09 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10409|X]]   |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -568,7 +568,7 @@ h2. _artdaq_ v3_03_02 (All packages additionally tagged with "artdaq-v3_03_02")
 h2. _artdaq_ v3_03_01 (All packages additionally tagged with tag "artdaq-v3_03_01")
 
 |/2.No.|/2. Product         |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_13_07  | v3_13_07  |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_04_02  | v3_04_03  |=. X |=. [[Artdaq_core_Release_Notes_30403|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_08  | v1_04_08  |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10408|X]]  |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -586,7 +586,7 @@ h2. _artdaq_ v3_03_01 (All packages additionally tagged with tag "artdaq-v3_03_0
 h2. _artdaq_ v3_03_00
 
 |/2.No.|/2. Product         |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |previous| new|
+|previous| new|
 | 1.| TRACE                 | v3_13_07  | v3_13_07  |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_03_00  | v3_04_02  |=. X |=. [[Artdaq_core_Release_Notes_30402|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_07  | v1_04_08  |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10408|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -604,7 +604,7 @@ h2. _artdaq_ v3_03_00
 h2. _artdaq_ v3_02_01
 
 |/2.No.|/2. Product         |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |current | next|
+|current | next|
 | 1.| TRACE                 | v3_13_07 | v3_13_09 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_02_01 | v3_03_00 |=. X |=. [[Artdaq_core_Release_Notes_30300|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_06 | v1_04_07 |=. X |=. [[artdaq-utilities:Artdaq_utilities_Release_Notes_10407|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -622,7 +622,7 @@ h2. _artdaq_ v3_02_01
 h2. _artdaq_ v3_02_00
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |current | next|
+|current | next|
 | 1.| TRACE                 | v3_13_06 | v3_13_07 |=. X |=.[[trace:Release_Notes_31307|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_02_00 | v3_02_01 |=. X |=.[[Artdaq_core_Release_Notes_30201|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_05 | v1_04_06 |=. X |=.[[artdaq-utilities:Artdaq_utilities_Release_Notes_10406|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -640,7 +640,7 @@ h2. _artdaq_ v3_02_00
 h2. _artdaq_ v3_01_00
 
 |/2.No.|/2. Product         |\2=. Version         |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |current   | next     |
+|current   | next     |
 | 1.| TRACE                 | v3_13_04 | v3_13_06 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_01_05 | v3_02_00 |=. X |=.[[Artdaq_core_Release_Notes_30200|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_03 | v1_04_05 |=. X |=.[[artdaq-utilities:Artdaq_utilities_Release_Notes_10405|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -658,7 +658,7 @@ h2. _artdaq_ v3_01_00
 h2. _artdaq_ v3_00_03
 
 |/2.No.|/2. Product         |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |current | next|
+|current | next|
 | 1.| TRACE                 | v3_13_04 | v3_13_04 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_01_04 | v3_01_05 |=. X |=. [[artdaq_core_Release_Notes_30105|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_02 | v1_04_03 |=. X |=. [[artdaq-utilities:|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -675,7 +675,7 @@ h2. _artdaq_ v3_00_03
 h2. _artdaq_ v3_00_02
 
 |/2.No.|/2. Product         |\2=. Version  |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |current | next|
+|current | next|
 | 1.| TRACE                 | v3_13_02 | v3_13_04 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_01_02 | v3_01_04 |=. X |=.[[artdaq_core_Release_Notes_30104|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_04_01 | v1_04_02 |=. X |=.[[artdaq-utilities:|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -692,7 +692,7 @@ h2. _artdaq_ v3_00_02
 h2. _artdaq_ v3_00_01
 
 |/2.No.|/2. Product         |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                            |current    | next|
+|current    | next|
 | 1.| TRACE                 | v3_09_01  | v3_13_02 |=. X | | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v3_00_00  | v3_01_02 |=. X |=.[[artdaq_core_Release_Notes_30102|X]] | ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_03_00  | v1_04_01 |=. X |=.[[artdaq-utilities:Artdaq_utilities_Release_Notes_10401|X]] | ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -709,7 +709,7 @@ h2. _artdaq_ v3_00_01
 h2. _artdaq_ v2_03_03
 
 |/2.No.|/2. Product            |\2=. Version         |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                               | current  | next     |
+| current  | next     |
 | 1.| TRACE                    | v3_09_00 | v3_09_01 |=.X |=.[[trace:Release_Notes_30901|X]] | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core              | v1_07_08 | v3_00_00 |=.X |=.[[Artdaq_core_Release_Notes_30000|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities         | v1_02_04a| v1_03_00 |=.X |=.[[artdaq-utilities:Artdaq_utilities_Release_Notes_10300|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -726,7 +726,7 @@ h2. _artdaq_ v2_03_03
 h2. _artdaq_ v2_03_02
 
 |/2.No.|/2. Product          |\2=. Version           |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                             |current    | next      |
+|current    | next      |
 | 1.| TRACE                  | v3_08_01  | v3_08_01  |=.X |=.* | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core            | v1_07_08  | v1_07_08  |=.X |=.[[Artdaq_core_Release_Notes_10708|X]] |ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities       | v1_02_03a | v1_02_04  |=.X |=.[[artdaq-utilities:Artdaq_utilities_Release_Notes_10204|X]] |ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
@@ -743,7 +743,7 @@ h2. _artdaq_ v2_03_02
 h2. _artdaq_ v2_03_01
 
 |/2.No.|/2. Product            |\2=. Version |/2. Tag Applied |/2. Release Notes |/2. Repository |
-                             |current | next|
+|current | next|
 | 1.| TRACE                 | v3_08_01 | v3_08_01  |=.X |    | [[trace:Making_a_TRACE_release_package]] |
 | 2.| artdaq_core           | v1_07_06 | v1_07_08  |=.X |=.[[Artdaq_core_Release_Notes_10708|X]] | ssh://p-artdaq@cdcvs.fnal.gov/cvs/projects/artdaq-core |
 | 3.| artdaq_utilities      | v1_02_03 | v1_02_03a |=.X |=.[[artdaq-utilities:|X]] | ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities |
