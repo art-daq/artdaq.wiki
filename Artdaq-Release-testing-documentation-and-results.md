@@ -217,9 +217,9 @@ example).
 8.  See below for run numbers of verified runs
 9.  See below for run numbers of verified runs
 
-#### DAQInterface simple_test_configs for v3_11_02 s110:e20
+#### DAQInterface simple_test_configs for v3_12_01 s112:e20
 
-| s112-e20                          | Low | High   | Multiple |             |                           |          |             |             |             |       |          |             |             |             |       |
+| s112-e20                          | Low | | |             |                           |  High           |             |             |             |       |          |       Multiple       |             |             |       |
 |-----------------------------------|----------|-------------|------------------|-------------|---------------------------|----------|-------------|-------------|-------------|-------|----------|-------------|-------------|-------------|-------|
 Configuration | Long Run | Short Run 1 | Short Run 2 | Short Run 3 | Notes | Long Run | Short Run 1 | Short Run 2 | Short Run 3 | Notes | Long Run | Short Run 1 | Short Run 2 | Short Run 3 | Notes
 ascii_simulator_example | 1 | 21 | 22 | 23 |  | 1 | 21 | 22 | 23 |  | 81 | 101 | 102 | 103 | 
