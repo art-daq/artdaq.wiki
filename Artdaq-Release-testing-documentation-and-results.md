@@ -115,6 +115,7 @@ from SciSoft.
 | v3_11_01 | s110:e20:prof | 2.03 GB/s | 1.73 GB/s | 2.45 GB/s | 2.01 GB/s | 84.48 MB/s | 931.39 MB/s | 72.25 MB/s | 343.24 MB/s |  
 | v3_11_02 | s110:e20:prof | 1.96 GB/s | 1.68 GB/s | 2.44 GB/s | 1.98 GB/s | 85.63 MB/s | 1.02 GB/s | 74.34 MB/s | 389.97 MB/s |
 | v3_12_01 | s112:e20:prof | 2.05 GB/s | 1.75 GB/s | 2.56 GB/s | 2.13 GB/s | 86.38 MB/s | 1.09 GB/s | 76.15 MB/s | 429.68 MB/s |
+| v3_12_02 | s112:e20:prof | 1.84 GB/s | 1.50 GB/s | 2.17 GB/s | 1.78 GB/s | 79.86 MB/s | 840.54 MB/s | 70.75 MB/s | 323.82 MB/s |
 
 ## artdaqDriver performance metrics
 
@@ -166,6 +167,7 @@ from SciSoft.
 | v3_11_01 | s110:e20:prof | 225 | 3376 | 2459 | 475 |  
 | v3_11_02 | s110:e20:prof | 206 | 3446 | 2449 | 499 |
 | v3_12_01 | s112:e20:prof | 220 | 4778 | 2437 | 475 |
+| v3_12_02 | s112:e20:prof | 215 | 4158 | 2466 | 434 |
 
 ## DAQInterface Example Configurations
 
@@ -200,6 +202,47 @@ example).
 `*`: Run during quick-mrb-start —run-demo test
 
 ## Testing Results
+
+### v3_12_02
+1.  Builds using Jenkins
+2.  Tests run on Jenkins
+3.  quick-mrb-start.sh downloads and installs *artdaq_demo* v3_12_02
+    with no options. (From `develop` only)
+4.  Results posted above for s112:e20 for performance comparison
+5.  Results posted above for s112:e20 for performance comparison
+6.  See below
+    1.  Example runs
+    2.  Output data file is created
+        1.  Event dump succeeds
+        2.  toyDump succeeds
+7.  See below for run numbers of verified runs
+8.  See below for run numbers of verified runs
+9.  See below for run numbers of verified runs
+
+#### DAQInterface simple_test_configs for v3_12_02 s112:e20
+
+| s112-e20                          | Low | | |             |                           |  High           |             |             |             |       |          |       Multiple       |             |             |       |
+|-----------------------------------|----------|-------------|------------------|-------------|---------------------------|----------|-------------|-------------|-------------|-------|----------|-------------|-------------|-------------|-------|
+| ascii_simulator_example | 1 | 21 | 22 | 23 |  | 1 | 21 | 22 | 23 |  | 81 | 101 | 102 | 103 |  |
+| circular_buffer_mode_example | 2 | 24 | 25 | 26 |  | 2 | 24 | 25 | 26 |  | 82 | 104 | 105 | 106 |  |
+| circular_buffer_mode_withRM | 3 | 79 | 80 | 81 | EVB Timeout | 3 | 27 | 28 | 29 |  | 83 | 107 | 108 | 109 |  |
+| complex_subsystems | 4 | 29 | 30 | 31 |  | 4 | 30 | 31 | 32 |  | 84 | 110 | 111 | 112 |  |
+| complicated_subsystems | 5 | 32 | 33 | 34 |  | 5 | 33 | 34 | 35 |  | 85 | 113 | 114 | 115 |  |
+| config_includes | 6 | 35 | 36 | 37 |  | 6 | 36 | 37 | 38 |  | 86 | 116 | 117 | 118 |  |
+| demo | 7 | 38 | 39 | 40 |  | 7 | 39 | 40 | 41 |  | 87 | 119 | 120 | 121 |  |
+| demo_largesystem | 8 | 41 | 42 | 43 |  | 8 | 42 | 43 | 44 |  | 88 | 122 | 123 | 124 |  |
+| eventbuilder_diskwriting | 9 | 44 | 45 | 46 |  | 9 | 45 | 46 | 47 |  | 89 | 125 | 126 | 127 |  |
+| file_closing_example | 10 | 47 | 48 | 49 |  | 10 | 48 | 49 | 50 |  | 90 | 128 | 129 | 130 |  |
+| mediumsystem_with_routing_manager | 11 | 82 | 83 | 84 | EVB Timeout | 11 | 51 | 52 | 53 |  | 91 | 159 | 160 | 161 | EVB Timeout |
+| mu2e_sample_system | 12 | 52 | 53 | 54 |  | 12 | 54 | 55 | 56 |  | 92 | 132 | 133 | 134 |  |
+| multiple_art_processes_example | 13 | 55 | 56 | 57 |  | 13 | 57 | 58 | 59 |  | 93 | 135 | 136 | 137 |  |
+| multiple_dataloggers | 14 | 58 | 59 | 60 |  | 14 | 60 | 61 | 62 |  | 94 | 138 | 139 | 140 |  |
+| multiple_fragment_ids | 15 | 61 | 62 | 63 |  | 15 | 63 | 64 | 65 |  | 95 | 141 | 142 | 143 |  |
+| request_based_dataflow_example | 16 | 64 | 65 | 66 |  | 16 | 66 | 67 | 68 |  | 96 | 144 | 145 | 146 |  |
+| routing_manager_example | 17 | 67 | 68 | 69 |  | 17 | 69 | 70 | 71 |  | 97 | 147 | 148 | 149 |  |
+| simple_subsystems | 18 | 70 | 71 | 72 |  | 18 | 72 | 73 | 74 |  | 98 | 150 | 151 | 152 |  |
+| subrun_example | 19 | 73 | 74 | 75 |  | 19 | 75 | 76 | 77 |  | 99 | 153 | 154 | 155 |  |
+| demo (Hung online monitor) | 20 | 76 | 77 | 78 |  | 20 | 78 | 79 | 80 |  | 100 | 156 | 157 | 158 |  |
 
 ### v3_12_01
 1.  Builds using Jenkins
