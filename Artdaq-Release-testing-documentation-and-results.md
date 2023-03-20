@@ -122,8 +122,8 @@ ironwork retired, ironvirt7 metrics begin
 | Version | Qualifiers | Shmem 100M Recv | Shmem 100M Send | TCP 100M Recv | TCP 100M Send | Shmem 5K Recv | Shmem 5K Send | TCP 5K Recv | TCP 5K Send |
 |---|---|---|---|---|---|---|---|---|---|
 | v3_12_02 | s112:e20:prof | 3.03 GB/s | 2.59 GB/s | 2.40 GB/s | 2.03 GB/s | 63.16 MB/s | 565.26 MB/s | 49.37 MB/s | 154.70 MB/s |
-| v3_12_03 | s112:e20:prof | 
-| v3_12_03 | s122:c15:prof | 
+| v3_12_03 | s112:e20:prof | 3.02 GB/s | 2.58 GB/s | 2.39 GB/s | 2.03 GB/s | 62.97 MB/s | 541.66 MB/s | 49.09 MB/s | 155.23 MB/s |
+| v3_12_03 | s122:c15:prof | 3.02 GB/s | 2.58 GB/s | 2.36 GB/s | 2.00 GB/s | 63.99 MB/s | 687.30 MB/s | 48.72 MB/s | 157.56 MB/s |
 
 ## artdaqDriver performance metrics
 
@@ -182,8 +182,8 @@ ironwork retired, ironvirt7 metrics begin
 | Version | Qualifiers | test1 (Frags (MB)/s) | test2 (Frags (KB)/s) | test3 (Frags (MB)/s) | test4 (Frags (MB)/s) |  
 |---------|------------|---------------------|-----------------------|----------------------|----------------------|
 | v3_12_02 | s112:e20:prof | 709 | 6489 | 1953 | 765 |
-| v3_12_03 | s112:e20:prof |
-| v3_12_03 | s122:c15:prof |
+| v3_12_03 | s112:e20:prof | 993 | 6618 | 1957 | 766 |
+| v3_12_03 | s122:c15:prof | 1104 | 8470 | 2446 | 906 |
 
 ## DAQInterface Example Configurations
 
