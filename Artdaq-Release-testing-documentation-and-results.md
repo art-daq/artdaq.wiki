@@ -117,6 +117,14 @@ from SciSoft.
 | v3_12_01 | s112:e20:prof | 2.05 GB/s | 1.75 GB/s | 2.56 GB/s | 2.13 GB/s | 86.38 MB/s | 1.09 GB/s | 76.15 MB/s | 429.68 MB/s |
 | v3_12_02 | s112:e20:prof | 1.84 GB/s | 1.50 GB/s | 2.17 GB/s | 1.78 GB/s | 79.86 MB/s | 840.54 MB/s | 70.75 MB/s | 323.82 MB/s |
 
+ironwork retired, ironvirt7 metrics begin
+
+| Version | Qualifiers | Shmem 100M Recv | Shmem 100M Send | TCP 100M Recv | TCP 100M Send | Shmem 5K Recv | Shmem 5K Send | TCP 5K Recv | TCP 5K Send |
+|---|---|---|---|---|---|---|---|---|---|
+| v3_12_02 | s112:e20:prof | 3.03 GB/s | 2.59 GB/s | 2.40 GB/s | 2.03 GB/s | 63.16 MB/s | 565.26 MB/s | 49.37 MB/s | 154.70 MB/s |
+| v3_12_03 | s112:e20:prof | 
+| v3_12_03 | s122:c15:prof | 
+
 ## artdaqDriver performance metrics
 
 | Version | Qualifiers | test1 (Frags (MB)/s) | test2 (Frags (KB)/s) | test3 (Frags (MB)/s) | test4 (Frags (MB)/s) |  
@@ -168,6 +176,14 @@ from SciSoft.
 | v3_11_02 | s110:e20:prof | 206 | 3446 | 2449 | 499 |
 | v3_12_01 | s112:e20:prof | 220 | 4778 | 2437 | 475 |
 | v3_12_02 | s112:e20:prof | 215 | 4158 | 2466 | 434 |
+
+ironwork retired, ironvirt7 metrics begin
+
+| Version | Qualifiers | test1 (Frags (MB)/s) | test2 (Frags (KB)/s) | test3 (Frags (MB)/s) | test4 (Frags (MB)/s) |  
+|---------|------------|---------------------|-----------------------|----------------------|----------------------|
+| v3_12_02 | s112:e20:prof | 709 | 6489 | 1953 | 765 |
+| v3_12_03 | s112:e20:prof |
+| v3_12_03 | s122:c15:prof |
 
 ## DAQInterface Example Configurations
 
