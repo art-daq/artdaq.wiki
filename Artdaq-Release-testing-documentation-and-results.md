@@ -179,11 +179,11 @@ ironwork retired, ironvirt7 metrics begin
 
 ironwork retired, ironvirt7 metrics begin
 
-| Version | Qualifiers | test1 (Frags (MB)/s) | test2 (Frags (KB)/s) | test3 (Frags (MB)/s) | test4 (Frags (MB)/s) |  
-|---------|------------|---------------------|-----------------------|----------------------|----------------------|
-| v3_12_02 | s112:e20:prof | 709 | 6489 | 1953 | 765 |
-| v3_12_03 | s112:e20:prof | 993 | 6618 | 1957 | 766 |
-| v3_12_03 | s122:c15:prof | 1104 | 8470 | 2446 | 906 |
+| Version | Qualifiers | test1 (Frags (MB)/s) | test2 (Frags (KB)/s) | test3 (Frags (MB)/s) | test4 (Frags (MB)/s) |  Notes |
+|---------|------------|---------------------|-----------------------|----------------------|----------------------|--------|
+| v3_12_02 | s112:e20:prof | 709 | 6489 | 1953 | 765 | |
+| v3_12_03 | s112:e20:prof | 993 | 6618 | 1957 | 766 | |
+| v3_12_03 | s122:c15:prof | 1104 | 8470 | 2446 | 906 | |
 | v3_12_07 | s112:e20:prof | 303 | 4179 | 2437 | 498 | mu2edaq13 |
 
 ## DAQInterface Example Configurations
