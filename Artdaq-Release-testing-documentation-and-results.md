@@ -125,6 +125,11 @@ ironwork retired, ironvirt7 metrics begin
 | v3_12_03 | s112:e20:prof | 3.02 GB/s | 2.58 GB/s | 2.39 GB/s | 2.03 GB/s | 62.97 MB/s | 541.66 MB/s | 49.09 MB/s | 155.23 MB/s |
 | v3_12_03 | s122:c15:prof | 3.02 GB/s | 2.58 GB/s | 2.36 GB/s | 2.00 GB/s | 63.99 MB/s | 687.30 MB/s | 48.72 MB/s | 157.56 MB/s |
 
+| Version | Qualifiers | Bundle 100M Recv | Bundle 100M Send | TCP 100M Recv | TCP 100M Send | Bundle 5K Recv | Bundle 5K Send | TCP 5K Recv | TCP 5K Send |
+|---|---|---|---|---|---|---|---|---|---|
+| v3_12_07 | s112:e20:prof |  | | 1.40 GB/s | 1.21 GB/s | 43.58 MB/s | 82.88 MB/s | 73.17 MB/s | 364.64 MB/s |
+| v3_13_00 | s128:e20:prof | 2.44 GB/s | 2.44 GB/s | 5.09 GB/s | 5.04 GB/s | 75.63 MB/s | 1.55 GB/s | 65.93 MB/s | 352.52 MB/s |
+
 ## artdaqDriver performance metrics
 
 | Version | Qualifiers | test1 (Frags (MB)/s) | test2 (Frags (KB)/s) | test3 (Frags (MB)/s) | test4 (Frags (MB)/s) |  
@@ -185,6 +190,7 @@ ironwork retired, ironvirt7 metrics begin
 | v3_12_03 | s112:e20:prof | 993 | 6618 | 1957 | 766 | |
 | v3_12_03 | s122:c15:prof | 1104 | 8470 | 2446 | 906 | |
 | v3_12_07 | s112:e20:prof | 303 | 4179 | 2437 | 498 | mu2edaq13 |
+| v3_13_00 | s128:e20:prof | 587 | 4346 | 3282 | 416 | |
 
 ## DAQInterface Example Configurations
 
